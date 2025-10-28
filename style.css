@@ -1,0 +1,47 @@
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+header {
+    background-image: linear-gradient(180deg, #c4b6fd, #93acfc);
+}
+.navbr-brand,
+.text-primary {
+    color: #0a58ca  !important;
+}
+ .nav-link {
+    font-size: 500;
+ }
+ .btn-primary {
+background-color: #0a58ca  !important;
+ border: none;
+ }
+ .btn-primary:hover{
+background-color: #257dfd !important;
+}
+
+.nav-link:hover {
+    color: #0a58ca ;
+}
+p{
+    font-size: 18px;
+}
+
+ .blue-bg {
+    background-color: #0a58ca;
+    color:#afff;
+
+}
+.text-primary{
+    color: #0a58ca;
+}
+.nav-tabs .nav-item.show .nav-link, .nave-tabs .nav-link.active {
+    border: none !important;
+    background-color: #0a58ca;
+  color: white;
+  padding: 4px 8px;
+}
+.nav-tabs{
+     border: none !important;
+   
+}
